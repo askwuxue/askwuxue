@@ -5,5 +5,3 @@
 目前在金融公司做 Agent 工具 
 
 不断通过 AI 拓宽人类边界
-
-[X · @wuxue188](https://x.com/wuxue188) · [邮箱 · 972523419wx@gmail.com](mailto:972523419wx@gmail.com)
