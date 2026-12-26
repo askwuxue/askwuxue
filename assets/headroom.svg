@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+  <title id="title">Headroom · 一点余量</title>
+  <desc id="desc">蓝灰色的远山之间，帆船驶过平静的湖面。</desc>
+  <style>
+    .sky { stop-color: #d7e8f5 }
+    .mist { stop-color: #f6fafb }
+    .water { stop-color: #bdd5e4 }
+    .paper { fill: #f2f7fa }
+    .sun { fill: #fffdf5 }
+    .far { fill: #ccdeeb }
+    .ridge { fill: #a6c3d8 }
+    .hill { fill: #7a9db7 }
+    .near { fill: #496d8a }
+    .ink { fill: #1b3954 }
+    .caption { fill: #456786 }
+    .wave { stroke: #fbfdff }
+    .bird { stroke: #496d8a }
+    @media (prefers-color-scheme: dark) {
+      .sky { stop-color: #162a40 }
+      .mist { stop-color: #557996 }
+      .water { stop-color: #1b354e }
+      .paper { fill: #152638 }
+      .sun { fill: #d8e9f5 }
+      .far { fill: #456682 }
+      .ridge { fill: #34536e }
+      .hill { fill: #243f59 }
+      .near { fill: #12283f }
+      .ink { fill: #edf5fc }
+      .caption { fill: #b1ccdf }
+      .wave { stroke: #8bb3cf }
+      .bird { stroke: #b1ccdf }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="292" rx="22"/></clipPath>
+    <linearGradient id="horizon" x2="0" y2="1">
+      <stop class="sky"/>
+      <stop class="mist" offset=".655"/>
+      <stop class="water" offset="1"/>
+    </linearGradient>
+    <linearGradient id="veil">
+      <stop stop-color="white" offset=".405"/>
+      <stop stop-color="white" stop-opacity="0" offset=".69"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1200" height="292" fill="url(#veil)"/></mask>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="292" fill="url(#horizon)"/>
+    <circle class="sun" cx="966" cy="99" r="52"/>
+    <path class="far" d="M335 184 427 168 509 136 536 140 620 112 655 120 687 113 742 131 795 116 832 120 891 93 911 97 934 110 957 115 1006 100 1074 119 1200 70V190H335Z"/>
+    <path class="ridge" d="M641 189 712 168 778 160 834 135 858 141 882 134 921 138 988 115 1023 108 1066 89 1083 92 1104 84 1147 101 1200 109V193H641Z"/>
+    <path class="hill" d="M452 173 531 143 575 138 617 124 659 133 697 148 741 153 782 169 820 176 841 185 883 191H452Z"/>
+    <path class="hill" d="M886 194 927 181 961 178 1000 162 1022 161 1064 141 1088 137 1134 114 1168 106 1200 94V194Z"/>
+    <path class="near" d="M448 158 518 169 574 178 600 190 637 194 691 203H448ZM986 208 1034 193 1064 192 1086 182 1125 173 1160 154 1200 144V208Z"/>
+    <g class="wave" fill="none" stroke-linecap="round">
+      <path stroke-width="2" opacity=".76" d="M682 199h117m12 0h23m67 0h66m-395 16h156m17 0h62m102-7h87m-56 7h20m9 0h151m-237 11h109m-59 8h35m67-3h100m-450 8h85m-68 15h141m108-5h49m-114 15h64m35 0h115m-545 13h133"/>
+      <path stroke-width="4" opacity=".72" d="M947 203h38m-27 15h15m-34 21h49m-22 15h13m-28 23h40"/>
+    </g>
+    <g class="bird" fill="none" stroke-width="3" stroke-linecap="round">
+      <path d="M715 66q12 0 18 9 4-11 17-15M759 47q9-1 13 6 4-8 12-10M780 81q8-1 12 5 2-6 10-8"/>
+    </g>
+    <g transform="translate(857 237)">
+      <path fill="#fff" d="M-3-59Q-6-37-29-7H-3ZM2-49V-7H21Z"/>
+      <path fill="#34546d" d="M-34-3H30L19 5H-25Z"/>
+      <path fill="#557f9f" opacity=".45" d="M-22 9H17L4 12H-16ZM-11 16H12L0 19Z"/>
+    </g>
+    <rect class="paper" width="1200" height="292" mask="url(#fade)"/>
+  </g>
+  <text x="72" y="150" class="ink" font-family="Helvetica Neue,Arial,sans-serif" font-weight="700" font-size="90" letter-spacing="-3">Headroom</text>
+  <rect class="caption" x="79" y="200" width="60" height="3" rx="1.5"/>
+  <text x="160" y="215" class="caption" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="39" letter-spacing="7">一点余量</text>
+</svg>
